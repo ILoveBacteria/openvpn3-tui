@@ -58,6 +58,18 @@ cp openvpn3-tui ~/.local/bin/
 sudo cp openvpn3-tui /usr/local/bin/
 ```
 
+### Install from a Debian package
+
+Build a `.deb` for the current Debian architecture (requires Go and `dpkg-deb`):
+
+```bash
+./packaging/build-deb.sh
+sudo apt install ./dist/openvpn3-tui_*.deb
+```
+
+The package installs `openvpn3-tui` to `/usr/bin`. OpenVPN3 Linux must still be
+installed and configured separately.
+
 ## Usage
 
 ```bash

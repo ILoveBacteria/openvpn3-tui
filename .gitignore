@@ -1,5 +1,6 @@
 # Binaries
 openvpn3-tui
+dist/
 *.exe
 *.exe~
 *.dll
