@@ -6,7 +6,8 @@ A terminal user interface for managing OpenVPN3 connections on Linux.
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 
-<img width="3825" height="1162" alt="image" src="https://github.com/user-attachments/assets/6a3a1705-0477-4bad-b700-87b5eda9626b" />
+<img width="3825" height="1162" alt="image" src="https://github.com/user-attachments/assets/d44bfec8-2a5f-4a3d-bad0-6c5318a756a1" />
+
 
 <img width="3825" height="1162" alt="image" src="https://github.com/user-attachments/assets/bf82aa13-4c15-49bc-8d37-87302041ad48" />
 
